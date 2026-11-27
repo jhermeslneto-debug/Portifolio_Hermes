@@ -13,4 +13,11 @@ export const projetos = [{
     tecnologias: ["HTML", "CSS", "JavaScript"],
     repositorio: "https://github.com/jhermeslneto-debug/Mata-Moscas"
 
+},{
+    id:3,
+    titulo: "Desenhológico",
+    descricao: "Projeto de criação de vídeos para um canal no YouTube ",
+    detalhes: "Uma página etc etc",
+    tecnologias: ["Youtube", 'Adobe', 'ElevenLabs',],
+    repositorio: ""
 }]

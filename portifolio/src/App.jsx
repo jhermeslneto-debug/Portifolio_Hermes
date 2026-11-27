@@ -32,7 +32,7 @@ function App() {
             <Perfil
               nome={perfil.nome}
               cidade={perfil.cidade}
-              resumo={perfil.resumo}
+              mresumo={perfil.mresumo}
               bio={perfil.bio}
             />
             <Card>

@@ -4,6 +4,9 @@ export const coresDasTecnologias = {
   CSS: 'violeta',
   JavaScript: 'ambar',
   React: 'teal',
+  Youtube: 'violeta',
+  ElevenLabs: 'teal',
+  Adobe: 'ambar',
 }
  
 // Botões do filtro de projetos (aula 30). A ordem daqui é a ordem na tela.
@@ -14,4 +17,7 @@ export const tecnologias = [
   'React',
   'Bootstrap',
   'Python',
+  'Youtube',
+  'ElevenLabs',
+  'Adobe',
 ]

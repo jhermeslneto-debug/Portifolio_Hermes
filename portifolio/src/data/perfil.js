@@ -2,10 +2,11 @@ export const perfil = {
     nome: "José Hermes",
     usuario: "Hermes",
     cargo: "Estudante",
-    cidade: "Maceió",
+    cidade: "Maceió, AL",
     email: "jhermeslneto@gmail.com",
-    resumo: "Estou aprendendo HTML,CSS,JS",
-    bio: "",
+    resumo: "Estudante de Administração e Desenvolvimento Web. Gosto de entender como as coisas funcionam e resolver problemas com lógica.",
+    mresumo: 'Atualmente morando em Cruz das Almas, BA. Sou estudante de Administração cursando 2°ano no CETEP Recôncavo II Alberto Torres. ',
+    bio: "Também participo do curso Juventude Dev, oferecido pela UFRB. Tenho interesse em tecnologia, matemática e programação, gosto de aprender coisas novas e estou sempre em busca de novos conhecimentos. Sou uma pessoa responsável, honesta, dedicada e tenho facilidade para aprender e desenvolver coisas novas.",
     habilidades: ['HTML', 'CSS', 'Bootstrap', 'JavaScript', 'React', 'Git'],
     formacao: [
     {
