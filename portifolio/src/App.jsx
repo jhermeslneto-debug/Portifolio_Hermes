@@ -2,6 +2,7 @@ import Header from "./components/Header/Header.jsx"
 import Hero from "./components/Hero/Hero.jsx"
 import {perfil} from './data/perfil.js'
 import { projetos } from './data/projetos.js'
+import { useEffect } from "react"
 import { coresDasTecnologias } from './data/tecnologias.js'
 import Footer from './components/Footer/Footer.jsx'
 import Secao from './components/Secao/Secao.jsx'
@@ -12,13 +13,11 @@ import CardProjeto from './components/CardProjeto/CardProjeto.jsx'
 import Icone from './components/Icone/Icone.jsx'
 import Formacao from './components/Formacao/Formacao.jsx'
 import ListaProjetos from './components/ListaProjetos/ListaProjetos.jsx'
-import { useEffect } from "react"
 
 function App() {
   useEffect(() => {
-    documento.title = `${perfil.nome} - portifolio`
+    document.title = `${perfil.nome} - portifolio`
   }, [])
-
   return (
     <>
     <Header usuario={perfil.usuario}/>
