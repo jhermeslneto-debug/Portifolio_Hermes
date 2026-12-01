@@ -12,8 +12,12 @@ import CardProjeto from './components/CardProjeto/CardProjeto.jsx'
 import Icone from './components/Icone/Icone.jsx'
 import Formacao from './components/Formacao/Formacao.jsx'
 import ListaProjetos from './components/ListaProjetos/ListaProjetos.jsx'
+import { useEffect } from "react"
 
 function App() {
+  useEffect(() => {
+    documento.title = `${perfil.nome} - portifolio`
+  }, [])
 
   return (
     <>
