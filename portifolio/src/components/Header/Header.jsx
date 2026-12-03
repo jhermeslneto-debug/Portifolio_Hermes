@@ -3,10 +3,17 @@ import Icone from '../Icone/Icone.jsx'
 
 function Header({ usuario }) {
     const [menuAberto, setMenuAberto] = useState(false)
+    const [secaoAtiva, setSecaoAtiva] = useState(() => window.location.hash)
 
     function fecharMenu() {
         setMenuAberto(false)
     }
+
+    function selecionarSecao(secao) {
+        setSecaoAtiva(`#${secao}`)
+        fecharMenu()
+    }
+
     return (
         <header className="cabecalho">
             <div className="container cabecalho__linha">
@@ -26,13 +33,28 @@ function Header({ usuario }) {
                 </button>
 
                 <nav className={menuAberto ? 'menu menu--aberto' : 'menu'}>
-                    <a className="menu__link" href="#sobre" onClick={fecharMenu}>
+                    <a
+                      className={secaoAtiva === '#sobre' ? 'menu__link menu__link--ativo' : 'menu__link'}
+                      href="#sobre"
+                      onClick={() => selecionarSecao('sobre')}
+                      aria-current={secaoAtiva === '#sobre' ? 'location' : undefined}
+                    >
                         Sobre
                     </a>
-                    <a className="menu__link" href="#projetos" onClick={fecharMenu}>
+                    <a
+                      className={secaoAtiva === '#projetos' ? 'menu__link menu__link--ativo' : 'menu__link'}
+                      href="#projetos"
+                      onClick={() => selecionarSecao('projetos')}
+                      aria-current={secaoAtiva === '#projetos' ? 'location' : undefined}
+                    >
                         Projetos
                     </a>
-                    <a className="menu__link" href="#contato" onClick={fecharMenu}>
+                    <a
+                      className={secaoAtiva === '#contato' ? 'menu__link menu__link--ativo' : 'menu__link'}
+                      href="#contato"
+                      onClick={() => selecionarSecao('contato')}
+                      aria-current={secaoAtiva === '#contato' ? 'location' : undefined}
+                    >
                         Contato
                     </a>
                 </nav>
