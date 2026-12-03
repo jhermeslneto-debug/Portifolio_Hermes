@@ -1,12 +1,14 @@
 // Cada tecnologia tem uma cor de etiqueta. As que não estão aqui ficam neutras.
 export const coresDasTecnologias = {
-  HTML: 'ambar',
-  CSS: 'violeta',
-  JavaScript: 'ambar',
-  React: 'teal',
-  Youtube: 'violeta',
-  ElevenLabs: 'teal',
-  Adobe: 'ambar',
+  HTML: 'vermelho',
+  CSS: 'vermelho',
+  JavaScript: 'vermelho',
+  React: 'vermelho',
+  Youtube: 'vermelho',
+  ElevenLabs: 'vermelho',
+  Adobe: 'vermelho',
+  Bootstrap: 'vermelho',
+  Git: 'vermelho',
 }
  
 // Botões do filtro de projetos (aula 30). A ordem daqui é a ordem na tela.

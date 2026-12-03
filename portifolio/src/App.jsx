@@ -1,3 +1,4 @@
+import { iconesHabilidades } from './components/Icones/Icones.jsx'
 import Header from "./components/Header/Header.jsx"
 import Hero from "./components/Hero/Hero.jsx"
 import {perfil} from './data/perfil.js'
@@ -13,6 +14,7 @@ import CardProjeto from './components/CardProjeto/CardProjeto.jsx'
 import Icone from './components/Icone/Icone.jsx'
 import Formacao from './components/Formacao/Formacao.jsx'
 import ListaProjetos from './components/ListaProjetos/ListaProjetos.jsx'
+
 
 function App() {
   useEffect(() => {
@@ -44,7 +46,7 @@ function App() {
                 {perfil.habilidades.map((habilidade) => (
                   <Badge
                     key={habilidade}
-                    texto={habilidade}
+                    texto={<>{iconesHabilidades[habilidade]} {habilidade}</>}
                     cor={coresDasTecnologias[habilidade]}
                   />
                 ))}
@@ -61,7 +63,7 @@ function App() {
           <div className="chamada">
             <div className="chamada__texto">
               <h2>
-                Vamos <span>conversar?</span>
+                Vamos conversar<span>?</span>
               </h2>
               <p>Estou em busca do primeiro estágio. Me mande uma mensagem!</p>
             </div>

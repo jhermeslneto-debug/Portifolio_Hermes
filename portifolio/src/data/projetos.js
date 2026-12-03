@@ -1,14 +1,14 @@
 export const projetos = [{
     id:1,
     titulo: "UEFA - IA LEAGUE",
-    descricao:"Evento fictício feito com HTML e CSS",
+    descricao:"Primeiro evento fictício feito com HTML e CSS",
     detalhes: "Uma página etc etc",
     tecnologias: ["HTML", "CSS",],
     repositorio: "https://github.com/jhermeslneto-debug/juventude-dev-Jose/tree/main/Atividade-Criar-Evento"
 },{
     id:2,
     titulo: 'Jogo (MATA-MOSCAS)',
-    descricao: 'Outro projeto',
+    descricao: 'Um jogo de navegador onde voce vai caçar moscas',
     detalhes: 'Outro projeto',
     tecnologias: ["HTML", "CSS", "JavaScript"],
     repositorio: "https://github.com/jhermeslneto-debug/Mata-Moscas"

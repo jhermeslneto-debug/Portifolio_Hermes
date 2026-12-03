@@ -19,7 +19,8 @@
                                             --destaque-borda, --brilho-botao)
      • Trocar o fundo ................... --fundo, --fundo-2 e --superficie
      • Trocar a letra ................... --fonte-texto e --fonte-codigo
-     • Trocar a cor das etiquetas ....... --etiqueta-teal-*, -ambar-*, -violeta-*
+     • Trocar a cor das etiquetas ....... --etiqueta-teal-*, -ambar-*,
+                                          -violeta-*, -vermelho-*
      • Arredondar mais ou menos ......... border-radius em .cartao, .botao, .filtro
      • Deixar o site mais largo/estreito . max-width em .container
      • Clarear/escurecer ................ o bloco :root[data-tema='light'] (aula 36)
@@ -67,7 +68,7 @@
      do ListaProjetos (aula 31), formulário e caixas do Contato/ProjetoDetalhe
      (aula 32), Carregando (aula 35) e o menu aberto no celular (Header, aula
      30). */
-  --superficie: #19383D;
+  --superficie: #13363b94;
   /* FUNDO DO CABEÇALHO FIXO. Mudar altera a cor da barra do Header (aula 29). É
      semitransparente: o conteúdo aparece borrado por trás quando você rola a
      página. */
@@ -161,7 +162,7 @@
   --glifo: rgba(94, 234, 212, 0.05);
   /* FUNDO DO BLOCO "VAMOS CONVERSAR" (chamada da Home, aula 30). No tema claro
      continua escuro de propósito, para o texto branco ler bem. */
-  --contato-fundo: #13444b;
+  --contato-fundo: #13363b94;
 
   /* ---- ETIQUETAS (Badge) ---- */
   /* ETIQUETA TEAL: cor do texto. Mudar altera o texto das etiquetas com
@@ -185,6 +186,9 @@
   --etiqueta-violeta-borda: rgba(196, 181, 253, 0.45);
   /* ETIQUETA VIOLETA: cor do fundo (Badge com cor="violeta", aula 29). */
   --etiqueta-violeta-fundo: rgba(196, 181, 253, 0.1);
+  --etiqueta-vermelho-cor: #17d375;
+  --etiqueta-vermelho-borda: #b43838;
+  --etiqueta-vermelho-fundo: rgba(231, 7, 52, 0.18);
   /* ETIQUETA NEUTRA: cor do texto. Mudar altera as etiquetas sem cor definida
      (Badge, aula 29), pois a etiqueta padrão é a neutra. */
   --etiqueta-neutra-cor: #e6eaf2;
@@ -258,7 +262,7 @@
   /* --glifo: o "</>" do Hero, agora numa versão escura bem suave */
   --glifo: rgba(18, 150, 139, 0.07);
   /* --contato-fundo: continua ESCURO de propósito (bloco "Vamos conversar" da Home) */
-  --contato-fundo:rgba(13, 156, 135, 0.05);
+  --contato-fundo: #13363b94;
 
   /* ---- ETIQUETAS (Badge) ---- */
   --etiqueta-teal-cor: #5eead4;
@@ -270,6 +274,9 @@
   --etiqueta-violeta-cor: #c4b5fd;
   --etiqueta-violeta-borda: rgba(109, 40, 217, 0.3);
   --etiqueta-violeta-fundo: rgba(139, 92, 246, 0.14);
+  --etiqueta-vermelho-cor: #F07A91;
+  --etiqueta-vermelho-borda: #477C83;
+  --etiqueta-vermelho-fundo: rgba(143, 20, 45, 0.18);
   --etiqueta-neutra-cor: #e6eaf2;
   --etiqueta-neutra-borda: rgba(15, 59, 64, 0.22);
   --etiqueta-neutra-fundo: rgba(15, 59, 64, 0.04);
@@ -764,7 +771,7 @@ main > .secao:last-child {
   padding: 0;
   border: 1px solid var(--borda-forte);
   border-radius: 50%;
-  background: var(--etiqueta-neutra-fundo);
+  background: rgba(0, 0, 0, 0.12);
   color: var(--texto);
 }
 
@@ -1044,6 +1051,15 @@ main > .secao:last-child {
   color: var(--etiqueta-violeta-cor);
   border-color: var(--etiqueta-violeta-borda);
   background: var(--etiqueta-violeta-fundo);
+}
+
+/* .etiqueta--vermelho
+   O QUE É: Etiqueta vermelha com contorno verde-azulado.
+   MUDAR: cores → variáveis --etiqueta-vermelho-*. */
+.etiqueta--vermelho {
+  color: var(--etiqueta-vermelho-cor);
+  border-color: var(--etiqueta-vermelho-borda);
+  background: var(--etiqueta-vermelho-fundo);
 }
 
 /* .lista-etiquetas
